@@ -99,7 +99,7 @@ You can do all of this from a browser, even on your phone, with **Google Cloud S
 2. On the **OAuth consent screen**, add your Google account under **Test users**, if you haven't already.
 3. Clone this repo and run the deploy script:
    ```bash
-   git clone https://github.com/ButtercupCreations/google-photos-mcp && cd google-photos-mcp
+   git clone https://github.com/FireflyCreations/google-photos-mcp && cd google-photos-mcp
    ALLOWED_EMAILS=you@gmail.com ./deploy/cloudrun.sh
    ```
    (If the repo is private, clone with a GitHub token: `https://<token>@github.com/...`.)
